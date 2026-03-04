@@ -1,0 +1,30 @@
+{
+  "n": 30,
+  "correct": 13,
+  "accuracy": 0.43333333333333335,
+  "avg_tokens": 13949.7,
+  "avg_latency_s": 187.25999999999996,
+  "total_time_s": 5617.799999999999,
+  "by_category": {
+    "Algebra": {
+      "n": 7,
+      "correct": 5,
+      "accuracy": 0.7142857142857143
+    },
+    "Combinatorics": {
+      "n": 10,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    "Geometry": {
+      "n": 11,
+      "correct": 5,
+      "accuracy": 0.45454545454545453
+    },
+    "Number Theory": {
+      "n": 4,
+      "correct": 4,
+      "accuracy": 1.0
+    }
+  }
+}

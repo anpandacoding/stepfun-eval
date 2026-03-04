@@ -1,0 +1,5 @@
+Model: apandacoding/Step-3.5-Flash-NVFP4
+Dataset: 30 problems
+Accuracy: 13/30 = 43.3%
+Avg tokens: 13950
+Avg latency: 187.3s

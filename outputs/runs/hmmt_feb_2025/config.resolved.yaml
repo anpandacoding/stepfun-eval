@@ -1,0 +1,13 @@
+{
+  "model": "apandacoding/Step-3.5-Flash-NVFP4",
+  "base_url": "http://localhost:8000/v1",
+  "system_prompt": "Solve the problem step by step. End with:\nFinal Answer: \\boxed{your_answer}\n</final>",
+  "stop_config": {
+    "max_tokens": 16384,
+    "temperature": 0.3,
+    "top_p": 1.0,
+    "seed": 0
+  },
+  "n_problems": 30,
+  "run_name": "hmmt_feb_2025"
+}

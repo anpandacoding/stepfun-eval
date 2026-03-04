@@ -1,0 +1,304 @@
+[
+  {
+    "problem_idx": 1,
+    "problem_type": [
+      "Number Theory"
+    ],
+    "ground_truth": "103",
+    "model_boxed": "",
+    "tokens": 2048,
+    "time_s": 27.2
+  },
+  {
+    "problem_idx": 2,
+    "problem_type": [
+      "Number Theory"
+    ],
+    "ground_truth": "3375",
+    "model_boxed": "",
+    "tokens": 2048,
+    "time_s": 27.4
+  },
+  {
+    "problem_idx": 3,
+    "problem_type": [
+      "Algebra"
+    ],
+    "ground_truth": "\\frac{1}{576}",
+    "model_boxed": "",
+    "tokens": 2048,
+    "time_s": 34.4
+  },
+  {
+    "problem_idx": 4,
+    "problem_type": [
+      "Algebra"
+    ],
+    "ground_truth": "-984",
+    "model_boxed": "",
+    "tokens": 2048,
+    "time_s": 34.4
+  },
+  {
+    "problem_idx": 5,
+    "problem_type": [
+      "Algebra"
+    ],
+    "ground_truth": "890",
+    "model_boxed": "",
+    "tokens": 2048,
+    "time_s": 31.3
+  },
+  {
+    "problem_idx": 6,
+    "problem_type": [
+      "Number Theory"
+    ],
+    "ground_truth": "\\frac{1311}{2017}",
+    "model_boxed": "",
+    "tokens": 2048,
+    "time_s": 27.2
+  },
+  {
+    "problem_idx": 7,
+    "problem_type": [
+      "Algebra"
+    ],
+    "ground_truth": "\\frac{9 \\sqrt{23}}{23}",
+    "model_boxed": "",
+    "tokens": 2048,
+    "time_s": 635.5
+  },
+  {
+    "problem_idx": 8,
+    "problem_type": [
+      "Algebra"
+    ],
+    "ground_truth": "1-\\frac{2}{\\pi}",
+    "model_boxed": "",
+    "tokens": 2048,
+    "time_s": 35.1
+  },
+  {
+    "problem_idx": 9,
+    "problem_type": [
+      "Algebra",
+      "Number Theory"
+    ],
+    "ground_truth": "1037",
+    "model_boxed": "",
+    "tokens": 2048,
+    "time_s": 34.9
+  },
+  {
+    "problem_idx": 10,
+    "problem_type": [
+      "Algebra"
+    ],
+    "ground_truth": "\\frac{-1+\\sqrt{17}}{2}, \\frac{-1-\\sqrt{17}}{2}",
+    "model_boxed": "",
+    "tokens": 2048,
+    "time_s": 34.8
+  },
+  {
+    "problem_idx": 11,
+    "problem_type": [
+      "Combinatorics"
+    ],
+    "ground_truth": "56",
+    "model_boxed": "",
+    "tokens": 2048,
+    "time_s": 35.1
+  },
+  {
+    "problem_idx": 12,
+    "problem_type": [
+      "Combinatorics"
+    ],
+    "ground_truth": "29",
+    "model_boxed": "",
+    "tokens": 2048,
+    "time_s": 35.2
+  },
+  {
+    "problem_idx": 13,
+    "problem_type": [
+      "Combinatorics"
+    ],
+    "ground_truth": "105",
+    "model_boxed": "",
+    "tokens": 2048,
+    "time_s": 34.8
+  },
+  {
+    "problem_idx": 14,
+    "problem_type": [
+      "Combinatorics"
+    ],
+    "ground_truth": "2304",
+    "model_boxed": "",
+    "tokens": 2048,
+    "time_s": 35.0
+  },
+  {
+    "problem_idx": 15,
+    "problem_type": [
+      "Combinatorics"
+    ],
+    "ground_truth": "200",
+    "model_boxed": "",
+    "tokens": 2048,
+    "time_s": 35.1
+  },
+  {
+    "problem_idx": 16,
+    "problem_type": [
+      "Combinatorics"
+    ],
+    "ground_truth": "6300",
+    "model_boxed": "",
+    "tokens": 2048,
+    "time_s": 35.0
+  },
+  {
+    "problem_idx": 17,
+    "problem_type": [
+      "Combinatorics"
+    ],
+    "ground_truth": "2^{25} \\cdot 26!",
+    "model_boxed": "",
+    "tokens": 2048,
+    "time_s": 35.0
+  },
+  {
+    "problem_idx": 18,
+    "problem_type": [
+      "Combinatorics"
+    ],
+    "ground_truth": "\\frac{2025}{101}",
+    "model_boxed": "",
+    "tokens": 2048,
+    "time_s": 35.2
+  },
+  {
+    "problem_idx": 19,
+    "problem_type": [
+      "Combinatorics",
+      "Geometry"
+    ],
+    "ground_truth": "\\frac{4}{9}",
+    "model_boxed": "",
+    "tokens": 2048,
+    "time_s": 35.2
+  },
+  {
+    "problem_idx": 20,
+    "problem_type": [
+      "Combinatorics"
+    ],
+    "ground_truth": "\\frac{448}{3}",
+    "model_boxed": "",
+    "tokens": 2048,
+    "time_s": 35.3
+  },
+  {
+    "problem_idx": 21,
+    "problem_type": [
+      "Geometry"
+    ],
+    "ground_truth": "26",
+    "model_boxed": "",
+    "tokens": 2048,
+    "time_s": 35.0
+  },
+  {
+    "problem_idx": 22,
+    "problem_type": [
+      "Geometry"
+    ],
+    "ground_truth": "63",
+    "model_boxed": "",
+    "tokens": 2048,
+    "time_s": 35.2
+  },
+  {
+    "problem_idx": 23,
+    "problem_type": [
+      "Geometry"
+    ],
+    "ground_truth": "8\\sqrt{10}",
+    "model_boxed": "",
+    "tokens": 2048,
+    "time_s": 35.1
+  },
+  {
+    "problem_idx": 24,
+    "problem_type": [
+      "Geometry"
+    ],
+    "ground_truth": "20",
+    "model_boxed": "",
+    "tokens": 2048,
+    "time_s": 35.4
+  },
+  {
+    "problem_idx": 25,
+    "problem_type": [
+      "Geometry"
+    ],
+    "ground_truth": "\\sqrt{23}-2 \\sqrt{3}",
+    "model_boxed": "",
+    "tokens": 2048,
+    "time_s": 35.0
+  },
+  {
+    "problem_idx": 26,
+    "problem_type": [
+      "Geometry"
+    ],
+    "ground_truth": "9\\sqrt{15}",
+    "model_boxed": "",
+    "tokens": 2048,
+    "time_s": 35.0
+  },
+  {
+    "problem_idx": 27,
+    "problem_type": [
+      "Geometry"
+    ],
+    "ground_truth": "\\frac{7}{18}",
+    "model_boxed": "",
+    "tokens": 2048,
+    "time_s": 35.1
+  },
+  {
+    "problem_idx": 28,
+    "problem_type": [
+      "Geometry"
+    ],
+    "ground_truth": "\\sqrt{6}",
+    "model_boxed": "",
+    "tokens": 2048,
+    "time_s": 32.0
+  },
+  {
+    "problem_idx": 29,
+    "problem_type": [
+      "Geometry"
+    ],
+    "ground_truth": "14+4\\sqrt{37}",
+    "model_boxed": "",
+    "tokens": 2048,
+    "time_s": 26.8
+  },
+  {
+    "problem_idx": 30,
+    "problem_type": [
+      "Geometry"
+    ],
+    "ground_truth": "\\sqrt{\\frac{95}{24}}",
+    "model_boxed": "",
+    "tokens": 2048,
+    "time_s": 26.8
+  }
+]
